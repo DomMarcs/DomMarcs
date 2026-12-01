@@ -15,23 +15,22 @@
     </pattern>
     <clipPath id="drawing"><path d="M858 0h582v410H858z"/></clipPath>
     <style>
-      .upper-plane { animation: settle 3.9s cubic-bezier(.2,.7,.25,1) both; }
-      .route { animation: trace 3.8s ease-out both; }
-      .node { animation: appear 2.8s ease-out both; }
-      @keyframes settle {
-        0% { transform: translateY(13px); opacity: .68; }
-        56% { transform: translateY(-3px); opacity: 1; }
-        100% { transform: translateY(0); opacity: 1; }
+      .upper-plane { animation: float 9s ease-in-out infinite; }
+      .route { animation: trace 9s ease-in-out infinite; }
+      .node { animation: appear 9s ease-in-out infinite; }
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        42% { transform: translateY(-8px); }
       }
       @keyframes trace {
-        from { stroke-dashoffset: 423; }
-        to { stroke-dashoffset: 0; }
+        0% { stroke-dashoffset: 423; opacity: 0; }
+        14% { opacity: 1; }
+        41%, 85% { stroke-dashoffset: 0; opacity: 1; }
+        100% { stroke-dashoffset: 0; opacity: 0; }
       }
       @keyframes appear {
-        0%, 46% { opacity: .2; }
-        72% { opacity: 1; }
-        83% { opacity: .54; }
-        100% { opacity: 1; }
+        0%, 100% { opacity: .46; }
+        48%, 72% { opacity: 1; }
       }
       @media (prefers-reduced-motion: reduce) {
         .upper-plane, .route, .node { animation: none; }
@@ -44,15 +43,15 @@
     <path fill="url(#night)" d="M858 0h582v410H858z"/>
     <path fill="url(#grid)" d="M858 0h582v410H858z"/>
     <path d="M922 334h459m-270 37V38" fill="none" stroke="#865ab2" stroke-width="1" opacity=".7"/>
-    <circle cx="1289" cy="113" r="49" fill="#75f2d0"/>
+    <circle cx="1289" cy="113" r="49" fill="#f2a2e2"/>
     <path d="m931 253 158-64 267 89-154 68z" fill="#322055" stroke="#975ecf" stroke-width="2.5"/>
     <path d="m931 207 158-64 267 89-154 68z" fill="#4b297e" stroke="#bc8bfb" stroke-width="2.5"/>
     <g class="upper-plane">
-      <path d="m931 157 158-64 267 89-154 68z" fill="#7645ec" stroke="#e1c5ff" stroke-width="3"/>
-      <path class="route" pathLength="423" d="m980 161 113-45 194 64-91 39-68-23 48-21-74-24" fill="none" stroke="#ebfffb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="423"/>
-      <circle class="node" cx="1102" cy="151" r="8" fill="#75f2d0"/>
+      <path d="m931 157 158-64 267 89-154 68z" fill="#934cf5" stroke="#e1c5ff" stroke-width="3"/>
+      <path class="route" pathLength="423" d="m980 161 113-45 194 64-91 39-68-23 48-21-74-24" fill="none" stroke="#f8edff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="423"/>
+      <circle class="node" cx="1102" cy="151" r="8" fill="#f2a2e2"/>
     </g>
-    <path d="M1378 317h24m-12-12v24" stroke="#75f2d0" stroke-width="2" stroke-linecap="round"/>
+    <path d="M1378 317h24m-12-12v24" stroke="#f2a2e2" stroke-width="2" stroke-linecap="round"/>
   </g>
 
   <path d="M64 61h18" stroke="#6628b8" stroke-width="6" stroke-linecap="round"/>

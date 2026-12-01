@@ -5,24 +5,28 @@
       <path d="M24 0H0V24" fill="none" stroke="#624488" stroke-width="1" opacity=".4"/>
     </pattern>
     <style>
-      .draw { stroke-dasharray: 1; animation: draw-in 2.6s ease-out both; }
-      .activate { animation: activate 1.4s ease-out var(--delay, 0s) both; }
-      .travel { animation: travel 1.9s ease-out var(--delay, .35s) both; }
-      .reply { animation: reply 1.9s ease-out .85s both; }
-      @keyframes draw-in { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      .draw { stroke-dasharray: 1; animation: draw-in 9.5s ease-out infinite; }
+      .activate { animation: activate 9.5s ease-out var(--delay, 0s) infinite both; }
+      .travel { animation: travel 9.5s ease-out var(--delay, .35s) infinite both; }
+      .reply { animation: reply 9.5s ease-out .85s infinite both; }
+      @keyframes draw-in {
+        0% { stroke-dashoffset: 1; opacity: 0; }
+        12% { opacity: 1; }
+        38%, 85% { stroke-dashoffset: 0; opacity: 1; }
+        100% { stroke-dashoffset: 0; opacity: 0; }
+      }
       @keyframes activate {
-        0% { opacity: .18; }
-        58% { opacity: 1; }
-        76% { opacity: .52; }
-        100% { opacity: 1; }
+        0%, 100% { opacity: .26; }
+        17%, 79% { opacity: 1; }
       }
       @keyframes travel {
-        from { transform: translateX(-23px); opacity: .25; }
-        to { transform: translateX(0); opacity: 1; }
+        0% { transform: translateX(-23px); opacity: 0; }
+        27%, 80% { transform: translateX(0); opacity: 1; }
+        100% { transform: translateX(0); opacity: 0; }
       }
       @keyframes reply {
-        from { transform: translateY(11px); opacity: .42; }
-        to { transform: translateY(0); opacity: 1; }
+        0%, 100% { transform: translateY(8px); opacity: .45; }
+        23%, 76% { transform: translateY(0); opacity: 1; }
       }
       @media (prefers-reduced-motion: reduce) {
         .draw, .activate, .travel, .reply { animation: none; }
@@ -36,7 +40,7 @@
   <rect x="143" y="28" width="452" height="141" fill="#422776" stroke="#dfccff" stroke-width="2"/>
       <path d="M143 58h452m-426 25h277m-277 24h277m-277 24h277m-277 24h277m19-79v76" fill="none" stroke="#955ec8" stroke-width="1.5"/>
       <path class="draw" pathLength="1" d="m177 138 51-20 43 8 44-35 50 9 53-26" fill="none" stroke="#dfccff" stroke-width="4" stroke-linejoin="round"/>
-      <g fill="#75f2d0"><circle class="activate" style="--delay:.6s" cx="228" cy="118" r="5"/><circle class="activate" style="--delay:1.3s" cx="315" cy="91" r="5"/><circle class="activate" style="--delay:2s" cx="418" cy="74" r="5"/><circle cx="483" cy="85" r="4"/><circle cx="483" cy="109" r="4"/><circle cx="483" cy="133" r="4"/></g>
+      <g fill="#f2a2e2"><circle class="activate" style="--delay:.6s" cx="228" cy="118" r="5"/><circle class="activate" style="--delay:1.3s" cx="315" cy="91" r="5"/><circle class="activate" style="--delay:2s" cx="418" cy="74" r="5"/><circle cx="483" cy="85" r="4"/><circle cx="483" cy="109" r="4"/><circle cx="483" cy="133" r="4"/></g>
       <path d="M498 85h65m-65 24h65m-65 24h65" fill="none" stroke="#dfccff" stroke-width="2"/>
   <path d="M33 230h17" stroke="#6628b8" stroke-width="5" stroke-linecap="round"/>
   <text x="65" y="237" fill="#6628b8" font-family="Consolas, monospace" font-size="22" font-weight="700">FRONTEND &amp; DATA</text>

@@ -1,6 +1,6 @@
-![Marcos Felipe Domborovski, full-stack software developer](artwork/banner.svg)
+![Marcos Felipe Domborovski, full-stack software developer](artwork/orchid/banner.svg)
 
-![TypeScript, Node.js, React, PHP, and Senior ERP](artwork/stack-strip.svg)
+![Scrolling technologies: TypeScript, JavaScript, Python, Java, Dart, PHP, SQL, LSP, HTML, CSS, Node.js, React, and Senior ERP](artwork/orchid/stack-strip.svg)
 
 <p>
   <a href="#profile-work">What I work on</a> ·
@@ -8,12 +8,12 @@
   <a href="#profile-projects">Selected projects</a>
 </p>
 
-<h2><img src="artwork/section-about.svg" width="34" height="34" alt=""> About</h2>
+<h2><img src="artwork/orchid/section-about.svg" width="34" height="34" alt=""> About</h2>
 
 I’m a full-stack software developer. Most of my current work is on the web, where I build internal applications, APIs, and integrations with JavaScript and TypeScript. I also customize Senior ERP, extend PHP systems, and build Discord bots. My hands-on experience includes Flutter apps, Python projects, and object-oriented programming in Java.
 
 <a name="profile-work"></a>
-<h2><img src="artwork/section-work.svg" width="34" height="34" alt=""> What I work on</h2>
+<h2><img src="artwork/orchid/section-work.svg" width="34" height="34" alt=""> What I work on</h2>
 
 - **Web applications** · Build interfaces, APIs, and data models for internal platforms and dashboards.
 - **Senior ERP and integrations** · Write rules in LSP (Linguagem Senior de Programação), integrate systems through web services, and build custom screens directly inside the ERP. I also work with database triggers and schema customizations using CBDS (Central de Banco de Dados Senior).
@@ -21,7 +21,7 @@ I’m a full-stack software developer. Most of my current work is on the web, wh
 - **Mobile, data, and AI projects** · Built Flutter features for offline caching and favorites, worked with Python web apps, and experimented with computer vision and local AI.
 
 <a name="profile-stack"></a>
-<h2><img src="artwork/section-stack.svg" width="34" height="34" alt=""> Languages and technologies</h2>
+<h2><img src="artwork/orchid/section-stack.svg" width="34" height="34" alt=""> Languages and technologies</h2>
 
 <table width="100%">
   <thead>
@@ -40,41 +40,41 @@ I’m a full-stack software developer. Most of my current work is on the web, wh
 </table>
 
 <a name="profile-projects"></a>
-<h2><img src="artwork/section-projects.svg" width="34" height="34" alt=""> Selected projects</h2>
+<h2><img src="artwork/orchid/section-projects.svg" width="34" height="34" alt=""> Selected projects</h2>
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="artwork/learning.svg" loading="lazy" alt="Corporate learning platform"></h3>
+      <h3><img src="artwork/orchid/learning.svg" loading="lazy" alt="Corporate learning platform"></h3>
       <p>Built an employee learning platform with an admin dashboard, learning paths, progress tracking, and PDF certificates. Later took over development of a version adapted for another company.</p>
       <p><strong>React · Vite · Express · Prisma · PostgreSQL</strong></p>
     </td>
     <td width="50%" valign="top">
-      <h3><img src="artwork/licensing.svg" loading="lazy" alt="ERP license management"></h3>
+      <h3><img src="artwork/orchid/licensing.svg" loading="lazy" alt="ERP license management"></h3>
       <p>Extended an ERP license management system, working on automation, the monitoring dashboard, and test coverage.</p>
       <p><strong>Next.js · TypeScript · Prisma · PostgreSQL · Playwright</strong></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="artwork/integration.svg" loading="lazy" alt="Budgeting and ERP integration"></h3>
+      <h3><img src="artwork/orchid/integration.svg" loading="lazy" alt="Budgeting and ERP integration"></h3>
       <p>Implemented backend features for budget administration, approval rules based on spending limits, and integration of financial entries with Senior ERP.</p>
       <p><strong>Node.js · NestJS · TypeScript · Oracle Database</strong></p>
     </td>
     <td width="50%" valign="top">
-      <h3><img src="artwork/dashboard.svg" loading="lazy" alt="Operations dashboard"></h3>
+      <h3><img src="artwork/orchid/dashboard.svg" loading="lazy" alt="Operations dashboard"></h3>
       <p>Built the frontend for an operations dashboard and improved how it loads and displays data from the backend.</p>
       <p><strong>TypeScript · Data integration</strong></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="artwork/service-desk.svg" loading="lazy" alt="IT asset management workflows"></h3>
+      <h3><img src="artwork/orchid/service-desk.svg" loading="lazy" alt="IT asset management workflows"></h3>
       <p>Customized GLPI workflows for IT assets and integrated device transfers with Senior ERP.</p>
       <p><strong>PHP · GLPI · Senior ERP</strong></p>
     </td>
     <td width="50%" valign="top">
-      <h3><img src="artwork/discord-bot.svg" loading="lazy" alt="Discord bot"></h3>
+      <h3><img src="artwork/orchid/discord-bot.svg" loading="lazy" alt="Discord bot"></h3>
       <p>Built and maintained a Discord bot with moderation, utility, and economy commands. Worked on reconnect behavior and deployment.</p>
       <p><strong>JavaScript · Node.js · Discord.js · MongoDB · Docker</strong></p>
       <p><a href="https://github.com/DomMarcs/BotJs1">View the source on GitHub</a></p>
