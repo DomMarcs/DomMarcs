@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="323" viewBox="0 0 740 323" role="img" aria-labelledby="title">
+  <title id="title">Budgeting &amp; integration</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#426487" stroke-width="1" opacity=".4"/>
+    </pattern>
+    <style>
+      .draw { stroke-dasharray: 1; animation: draw-in 2.6s ease-out both; }
+      .activate { animation: activate 1.4s ease-out var(--delay, 0s) both; }
+      .travel { animation: travel 1.9s ease-out var(--delay, .35s) both; }
+      .reply { animation: reply 1.9s ease-out .85s both; }
+      @keyframes draw-in { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      @keyframes activate {
+        0% { opacity: .18; }
+        58% { opacity: 1; }
+        76% { opacity: .52; }
+        100% { opacity: 1; }
+      }
+      @keyframes travel {
+        from { transform: translateX(-23px); opacity: .25; }
+        to { transform: translateX(0); opacity: 1; }
+      }
+      @keyframes reply {
+        from { transform: translateY(11px); opacity: .42; }
+        to { transform: translateY(0); opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .draw, .activate, .travel, .reply { animation: none; }
+      }
+    </style>
+  </defs>
+  <path fill="#f8f2e6" d="M0 0h740v323H0z"/>
+  <path fill="#193352" d="M0 0h740v196H0z"/>
+  <path fill="#213f65" d="M550 0h190v196H550z"/>
+  <path fill="url(#grid)" d="M0 0h740v196H0z"/>
+  <style>
+        .packet { animation: transfer 4.3s ease-in-out both; }
+        .core { animation: acknowledge 4.3s ease-in-out both; transform-origin: 370px 99px; }
+        @keyframes transfer {
+          0%, 9% { transform: translate(0, -28px); opacity: .22; }
+          27% { transform: translate(51px, -28px); opacity: 1; }
+          42% { transform: translate(51px, 0); opacity: 1; }
+          78%, 100% { transform: translate(150px, 0); opacity: 1; }
+        }
+        @keyframes acknowledge {
+          0%, 66%, 100% { transform: scale(1); }
+          82% { transform: scale(1.12); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .packet, .core { animation: none; }
+        }
+      </style>
+      <path d="M220 71h51v28h64m-115 28h51V99m134 0h64V71h51m-51 28v28h51" fill="none" stroke="#abcaff" stroke-width="2"/>
+      <g fill="#315684" stroke="#abcaff" stroke-width="2">
+        <rect x="129" y="48" width="91" height="46"/><rect x="129" y="104" width="91" height="46"/>
+        <rect x="520" y="48" width="91" height="46"/><rect x="520" y="104" width="91" height="46"/>
+      </g>
+      <path d="M151 71h48m-48 56h48m342-56h48m-48 56h48" fill="none" stroke="#abcaff" stroke-width="2"/>
+      <path class="core" d="m370 64 35 35-35 35-35-35z" fill="#385d98" stroke="#ffb679" stroke-width="3"/>
+      <circle class="packet" cx="220" cy="99" r="7" fill="#ffb679"/>
+  <path d="M33 230h17" stroke="#27539f" stroke-width="5" stroke-linecap="round"/>
+  <text x="65" y="237" fill="#27539f" font-family="Consolas, monospace" font-size="22" font-weight="700">BACKEND &amp; BUSINESS RULES</text>
+  <text x="31" y="289" fill="#182941" font-family="'Segoe UI', Arial, sans-serif" font-size="49" font-weight="700">Budgeting &amp; integration</text>
+  <path d="M1 1h738v321H1z" fill="none" stroke="#9bacc0" stroke-width="2"/>
+</svg>

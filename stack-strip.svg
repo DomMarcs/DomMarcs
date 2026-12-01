@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="96" viewBox="0 0 1440 96" role="img" aria-labelledby="title">
+  <title id="title">TypeScript, Node.js, React, PHP, and Senior ERP</title>
+  <defs>
+    <linearGradient id="strip" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#182d48"/>
+      <stop offset=".55" stop-color="#1e3a63"/>
+      <stop offset="1" stop-color="#142b48"/>
+    </linearGradient>
+    <clipPath id="bounds"><rect width="1440" height="96"/></clipPath>
+    <style>
+      .stack { animation: rail-arrival 4.7s cubic-bezier(.15,.68,.25,1) both; }
+      .signal { animation: rail-signal 4.7s ease-out both; }
+      @keyframes rail-arrival {
+        from { transform: translateX(-35px); opacity: .56; }
+        74%, to { transform: translateX(0); opacity: 1; }
+      }
+      @keyframes rail-signal { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .stack, .signal { animation: none; }
+      }
+    </style>
+  </defs>
+  <rect width="1440" height="96" fill="url(#strip)"/>
+  <path d="M1 1h1438v94H1z" stroke="#577293" stroke-width="2" fill="none"/>
+  <g clip-path="url(#bounds)">
+    <path d="M43 79h1354" stroke="#5d789a" stroke-width="2"/>
+    <g class="stack" fill="#f7eee1" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="43" font-weight="700">
+      <text x="167" y="61">TypeScript</text>
+      <text x="448" y="61">Node.js</text>
+      <text x="681" y="61">React</text>
+      <text x="897" y="61">PHP</text>
+      <text x="1193" y="61">Senior ERP</text>
+      <g fill="#ffb679">
+        <circle cx="326" cy="47" r="4"/>
+        <circle cx="563" cy="47" r="4"/>
+        <circle cx="786" cy="47" r="4"/>
+        <circle cx="987" cy="47" r="4"/>
+      </g>
+    </g>
+    <path class="signal" d="M43 79h1354" pathLength="1" stroke="#ffb679" stroke-width="3" stroke-dasharray="1"/>
+  </g>
+</svg>

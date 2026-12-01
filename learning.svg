@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="323" viewBox="0 0 740 323" role="img" aria-labelledby="title">
+  <title id="title">Corporate learning</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#426487" stroke-width="1" opacity=".4"/>
+    </pattern>
+    <style>
+      .draw { stroke-dasharray: 1; animation: draw-in 2.6s ease-out both; }
+      .activate { animation: activate 1.4s ease-out var(--delay, 0s) both; }
+      .travel { animation: travel 1.9s ease-out var(--delay, .35s) both; }
+      .reply { animation: reply 1.9s ease-out .85s both; }
+      @keyframes draw-in { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      @keyframes activate {
+        0% { opacity: .18; }
+        58% { opacity: 1; }
+        76% { opacity: .52; }
+        100% { opacity: 1; }
+      }
+      @keyframes travel {
+        from { transform: translateX(-23px); opacity: .25; }
+        to { transform: translateX(0); opacity: 1; }
+      }
+      @keyframes reply {
+        from { transform: translateY(11px); opacity: .42; }
+        to { transform: translateY(0); opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .draw, .activate, .travel, .reply { animation: none; }
+      }
+    </style>
+  </defs>
+  <path fill="#f8f2e6" d="M0 0h740v323H0z"/>
+  <path fill="#193352" d="M0 0h740v196H0z"/>
+  <path fill="#213f65" d="M550 0h190v196H550z"/>
+  <path fill="url(#grid)" d="M0 0h740v196H0z"/>
+  <path d="M146 133v23h417m-253-23v23m166-23v23" fill="none" stroke="#abcaff" stroke-width="2"/>
+      <g fill="#315684" stroke="#abcaff" stroke-width="2">
+        <rect x="95" y="48" width="102" height="85"/><rect x="259" y="48" width="102" height="85"/>
+        <rect x="425" y="48" width="102" height="85"/>
+      </g>
+      <path d="M111 72h69m-69 20h48m116-20h69m-69 20h48m118-20h69m-69 20h48" fill="none" stroke="#abcaff" stroke-width="2"/>
+      <path class="draw" pathLength="1" d="M146 156h417" fill="none" stroke="#ffb679" stroke-width="3"/>
+      <g class="activate" style="--delay:2s"><circle cx="578" cy="156" r="15" fill="#ffb679"/>
+      <path d="m570 156 6 6 10-12" fill="none" stroke="#182941" stroke-width="2.5"/></g>
+  <path d="M33 230h17" stroke="#27539f" stroke-width="5" stroke-linecap="round"/>
+  <text x="65" y="237" fill="#27539f" font-family="Consolas, monospace" font-size="22" font-weight="700">FULL-STACK PRODUCT</text>
+  <text x="31" y="289" fill="#182941" font-family="'Segoe UI', Arial, sans-serif" font-size="49" font-weight="700">Corporate learning</text>
+  <path d="M1 1h738v321H1z" fill="none" stroke="#9bacc0" stroke-width="2"/>
+</svg>

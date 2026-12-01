@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="323" viewBox="0 0 740 323" role="img" aria-labelledby="title">
+  <title id="title">IT asset workflows</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#426487" stroke-width="1" opacity=".4"/>
+    </pattern>
+    <style>
+      .draw { stroke-dasharray: 1; animation: draw-in 2.6s ease-out both; }
+      .activate { animation: activate 1.4s ease-out var(--delay, 0s) both; }
+      .travel { animation: travel 1.9s ease-out var(--delay, .35s) both; }
+      .reply { animation: reply 1.9s ease-out .85s both; }
+      @keyframes draw-in { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      @keyframes activate {
+        0% { opacity: .18; }
+        58% { opacity: 1; }
+        76% { opacity: .52; }
+        100% { opacity: 1; }
+      }
+      @keyframes travel {
+        from { transform: translateX(-23px); opacity: .25; }
+        to { transform: translateX(0); opacity: 1; }
+      }
+      @keyframes reply {
+        from { transform: translateY(11px); opacity: .42; }
+        to { transform: translateY(0); opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .draw, .activate, .travel, .reply { animation: none; }
+      }
+    </style>
+  </defs>
+  <path fill="#f8f2e6" d="M0 0h740v323H0z"/>
+  <path fill="#193352" d="M0 0h740v196H0z"/>
+  <path fill="#213f65" d="M550 0h190v196H550z"/>
+  <path fill="url(#grid)" d="M0 0h740v196H0z"/>
+  <g fill="#2b4c7a" stroke="#abcaff" stroke-width="2">
+        <rect x="118" y="47" width="141" height="105"/><rect x="481" y="47" width="141" height="105"/>
+        <rect x="314" y="65" width="112" height="69"/>
+      </g>
+      <path d="M259 99h55m112 0h55M134 75h109m-109 24h88m-88 24h74m273-48h109m-109 24h88m-88 24h74m-262-24h37" fill="none" stroke="#abcaff" stroke-width="2"/>
+      <path d="m372 92 8 7-8 7" fill="none" stroke="#ffb679" stroke-width="3"/>
+      <circle class="travel" cx="286" cy="99" r="5" fill="#ffb679"/><circle class="travel" style="--delay:1.25s" cx="452" cy="99" r="5" fill="#ffb679"/>
+  <path d="M33 230h17" stroke="#27539f" stroke-width="5" stroke-linecap="round"/>
+  <text x="65" y="237" fill="#27539f" font-family="Consolas, monospace" font-size="22" font-weight="700">PHP / GLPI CUSTOMIZATION</text>
+  <text x="31" y="289" fill="#182941" font-family="'Segoe UI', Arial, sans-serif" font-size="49" font-weight="700">IT asset workflows</text>
+  <path d="M1 1h738v321H1z" fill="none" stroke="#9bacc0" stroke-width="2"/>
+</svg>
