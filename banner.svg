@@ -3,15 +3,15 @@
   <desc id="desc">Full-stack software developer. Layers representing interfaces, services, and data.</desc>
   <defs>
     <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
-      <stop stop-color="#faf5e8"/>
-      <stop offset="1" stop-color="#e8e8e1"/>
+      <stop stop-color="#fbf5ff"/>
+      <stop offset="1" stop-color="#eee0ff"/>
     </linearGradient>
     <linearGradient id="night" x1="0" x2="1" y1="0" y2="1">
-      <stop stop-color="#173459"/>
-      <stop offset="1" stop-color="#102138"/>
+      <stop stop-color="#3a1b66"/>
+      <stop offset="1" stop-color="#1b0d30"/>
     </linearGradient>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" fill="none" stroke="#355478" stroke-width="1" opacity=".48"/>
+      <path d="M28 0H0V28" fill="none" stroke="#69498e" stroke-width="1" opacity=".48"/>
     </pattern>
     <clipPath id="drawing"><path d="M858 0h582v410H858z"/></clipPath>
     <style>
@@ -43,23 +43,23 @@
   <g clip-path="url(#drawing)">
     <path fill="url(#night)" d="M858 0h582v410H858z"/>
     <path fill="url(#grid)" d="M858 0h582v410H858z"/>
-    <path d="M922 334h459m-270 37V38" fill="none" stroke="#567499" stroke-width="1" opacity=".7"/>
-    <circle cx="1289" cy="113" r="49" fill="#ffb679"/>
-    <path d="m931 253 158-64 267 89-154 68z" fill="#1b3357" stroke="#6389bc" stroke-width="2.5"/>
-    <path d="m931 207 158-64 267 89-154 68z" fill="#24446f" stroke="#88b3ef" stroke-width="2.5"/>
+    <path d="M922 334h459m-270 37V38" fill="none" stroke="#865ab2" stroke-width="1" opacity=".7"/>
+    <circle cx="1289" cy="113" r="49" fill="#75f2d0"/>
+    <path d="m931 253 158-64 267 89-154 68z" fill="#322055" stroke="#975ecf" stroke-width="2.5"/>
+    <path d="m931 207 158-64 267 89-154 68z" fill="#4b297e" stroke="#bc8bfb" stroke-width="2.5"/>
     <g class="upper-plane">
-      <path d="m931 157 158-64 267 89-154 68z" fill="#355fa7" stroke="#abd0ff" stroke-width="3"/>
-      <path class="route" pathLength="423" d="m980 161 113-45 194 64-91 39-68-23 48-21-74-24" fill="none" stroke="#f9f1d9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="423"/>
-      <circle class="node" cx="1102" cy="151" r="8" fill="#ffb679"/>
+      <path d="m931 157 158-64 267 89-154 68z" fill="#7645ec" stroke="#e1c5ff" stroke-width="3"/>
+      <path class="route" pathLength="423" d="m980 161 113-45 194 64-91 39-68-23 48-21-74-24" fill="none" stroke="#ebfffb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="423"/>
+      <circle class="node" cx="1102" cy="151" r="8" fill="#75f2d0"/>
     </g>
-    <path d="M1378 317h24m-12-12v24" stroke="#ffb679" stroke-width="2" stroke-linecap="round"/>
+    <path d="M1378 317h24m-12-12v24" stroke="#75f2d0" stroke-width="2" stroke-linecap="round"/>
   </g>
 
-  <path d="M64 61h18" stroke="#27539f" stroke-width="6" stroke-linecap="round"/>
-  <text x="101" y="69" fill="#27539f" font-family="Consolas, monospace" font-size="27" font-weight="700">@DomMarcs</text>
-  <text x="60" y="168" fill="#182941" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700">Marcos Felipe</text>
-  <text x="60" y="256" fill="#182941" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700">Domborovski</text>
-  <path d="M63 310h728" stroke="#bbcad7" stroke-width="2"/>
-  <text x="63" y="356" fill="#20478f" font-family="Consolas, monospace" font-size="32" font-weight="700" letter-spacing="1">FULL-STACK SOFTWARE DEVELOPER</text>
-  <path d="M1 1h1438v408H1z" fill="none" stroke="#9bacc0" stroke-width="2"/>
+  <path d="M64 61h18" stroke="#6628b8" stroke-width="6" stroke-linecap="round"/>
+  <text x="101" y="69" fill="#6628b8" font-family="Consolas, monospace" font-size="27" font-weight="700">@DomMarcs</text>
+  <text x="60" y="168" fill="#281641" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700">Marcos Felipe</text>
+  <text x="60" y="256" fill="#281641" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700">Domborovski</text>
+  <path d="M63 310h728" stroke="#dbc6ef" stroke-width="2"/>
+  <text x="63" y="356" fill="#652ab7" font-family="Consolas, monospace" font-size="32" font-weight="700" letter-spacing="1">FULL-STACK SOFTWARE DEVELOPER</text>
+  <path d="M1 1h1438v408H1z" fill="none" stroke="#a58cbd" stroke-width="2"/>
 </svg>

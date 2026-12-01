@@ -2,7 +2,7 @@
   <title id="title">Discord bot</title>
   <defs>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#426487" stroke-width="1" opacity=".4"/>
+      <path d="M24 0H0V24" fill="none" stroke="#624488" stroke-width="1" opacity=".4"/>
     </pattern>
     <style>
       .draw { stroke-dasharray: 1; animation: draw-in 2.6s ease-out both; }
@@ -29,19 +29,19 @@
       }
     </style>
   </defs>
-  <path fill="#f8f2e6" d="M0 0h740v323H0z"/>
-  <path fill="#193352" d="M0 0h740v196H0z"/>
-  <path fill="#213f65" d="M550 0h190v196H550z"/>
+  <path fill="#f6efff" d="M0 0h740v323H0z"/>
+  <path fill="#271441" d="M0 0h740v196H0z"/>
+  <path fill="#371d61" d="M550 0h190v196H550z"/>
   <path fill="url(#grid)" d="M0 0h740v196H0z"/>
-  <path d="M110 45h306v77H197l-30 26v-26h-57z" fill="#315684" stroke="#abcaff" stroke-width="2"/>
-      <path d="m149 69 16 14-16 12m31 0h37" fill="none" stroke="#abcaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 45h306v77H197l-30 26v-26h-57z" fill="#503082" stroke="#dfccff" stroke-width="2"/>
+      <path d="m149 69 16 14-16 12m31 0h37" fill="none" stroke="#dfccff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
       <g class="reply">
-        <path d="M361 91h268v63h-49v25l-33-25H361z" fill="#254671" stroke="#abcaff" stroke-width="2"/>
-        <path d="M410 120h102m-102 16h62" fill="none" stroke="#abcaff" stroke-width="3" stroke-linecap="round"/>
-        <g fill="#ffb679"><circle class="activate" style="--delay:1.65s" cx="548" cy="121" r="5"/><circle class="activate" style="--delay:1.9s" cx="568" cy="121" r="5"/><circle class="activate" style="--delay:2.15s" cx="588" cy="121" r="5"/></g>
+        <path d="M361 91h268v63h-49v25l-33-25H361z" fill="#3c2369" stroke="#dfccff" stroke-width="2"/>
+        <path d="M410 120h102m-102 16h62" fill="none" stroke="#dfccff" stroke-width="3" stroke-linecap="round"/>
+        <g fill="#75f2d0"><circle class="activate" style="--delay:1.65s" cx="548" cy="121" r="5"/><circle class="activate" style="--delay:1.9s" cx="568" cy="121" r="5"/><circle class="activate" style="--delay:2.15s" cx="588" cy="121" r="5"/></g>
       </g>
-  <path d="M33 230h17" stroke="#27539f" stroke-width="5" stroke-linecap="round"/>
-  <text x="65" y="237" fill="#27539f" font-family="Consolas, monospace" font-size="22" font-weight="700">PERSONAL PROJECT · PUBLIC CODE</text>
-  <text x="31" y="289" fill="#182941" font-family="'Segoe UI', Arial, sans-serif" font-size="49" font-weight="700">Discord bot</text>
-  <path d="M1 1h738v321H1z" fill="none" stroke="#9bacc0" stroke-width="2"/>
+  <path d="M33 230h17" stroke="#6628b8" stroke-width="5" stroke-linecap="round"/>
+  <text x="65" y="237" fill="#6628b8" font-family="Consolas, monospace" font-size="22" font-weight="700">PERSONAL PROJECT · PUBLIC CODE</text>
+  <text x="31" y="289" fill="#281641" font-family="'Segoe UI', Arial, sans-serif" font-size="49" font-weight="700">Discord bot</text>
+  <path d="M1 1h738v321H1z" fill="none" stroke="#a58cbd" stroke-width="2"/>
 </svg>

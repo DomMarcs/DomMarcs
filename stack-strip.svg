@@ -2,9 +2,9 @@
   <title id="title">TypeScript, Node.js, React, PHP, and Senior ERP</title>
   <defs>
     <linearGradient id="strip" x1="0" x2="1" y1="0" y2="0">
-      <stop stop-color="#182d48"/>
-      <stop offset=".55" stop-color="#1e3a63"/>
-      <stop offset="1" stop-color="#142b48"/>
+      <stop stop-color="#291542"/>
+      <stop offset=".55" stop-color="#3b1c67"/>
+      <stop offset="1" stop-color="#211137"/>
     </linearGradient>
     <clipPath id="bounds"><rect width="1440" height="96"/></clipPath>
     <style>
@@ -21,22 +21,22 @@
     </style>
   </defs>
   <rect width="1440" height="96" fill="url(#strip)"/>
-  <path d="M1 1h1438v94H1z" stroke="#577293" stroke-width="2" fill="none"/>
+  <path d="M1 1h1438v94H1z" stroke="#8c60b7" stroke-width="2" fill="none"/>
   <g clip-path="url(#bounds)">
-    <path d="M43 79h1354" stroke="#5d789a" stroke-width="2"/>
-    <g class="stack" fill="#f7eee1" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="43" font-weight="700">
+    <path d="M43 79h1354" stroke="#885bb6" stroke-width="2"/>
+    <g class="stack" fill="#f8efff" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="43" font-weight="700">
       <text x="167" y="61">TypeScript</text>
       <text x="448" y="61">Node.js</text>
       <text x="681" y="61">React</text>
       <text x="897" y="61">PHP</text>
       <text x="1193" y="61">Senior ERP</text>
-      <g fill="#ffb679">
+      <g fill="#75f2d0">
         <circle cx="326" cy="47" r="4"/>
         <circle cx="563" cy="47" r="4"/>
         <circle cx="786" cy="47" r="4"/>
         <circle cx="987" cy="47" r="4"/>
       </g>
     </g>
-    <path class="signal" d="M43 79h1354" pathLength="1" stroke="#ffb679" stroke-width="3" stroke-dasharray="1"/>
+    <path class="signal" d="M43 79h1354" pathLength="1" stroke="#75f2d0" stroke-width="3" stroke-dasharray="1"/>
   </g>
 </svg>
