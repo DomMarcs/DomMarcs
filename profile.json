@@ -1,0 +1,62 @@
+{
+  "login": "DomMarcs",
+  "name": ["Marcos Felipe", "Domborovski"],
+  "role": "Desenvolvedor full-stack",
+  "company": "TerceirizeMais",
+  "tagline": "Do pedido de compra à aprovação.",
+  "summary": "I build internal platforms for procurement, budget approvals and corporate training.",
+  "location": "Toledo, Paraná, Brasil",
+  "education": "Engenharia de Software na Faculdade Donaduzzi (Biopark)",
+  "languages": "Português nativo e inglês técnico.",
+  "email": "marcosfelipedomborovski@gmail.com",
+  "work": [
+    ["platforms", "Plataformas internas", "Desenvolvo as telas, APIs e consultas que as equipes usam no dia a dia."],
+    ["approval", "Compras e orçamento", "Conecto pedidos de compra às etapas de aprovação do orçamento."],
+    ["learning", "Educação corporativa", "Crio plataformas de treinamento on-line para as equipes."],
+    ["reports", "Relatórios", "Integro dados do Senior ERP, do Senior HCM e do GLPI para gerar relatórios."]
+  ],
+  "stack": [
+    {
+      "name": "Linguagens",
+      "primary": ["TypeScript", "Oracle SQL / PL/SQL"],
+      "secondary": ["Python", "PHP"]
+    },
+    {
+      "name": "Front-end",
+      "primary": ["React", "Next.js (App Router)", "Tailwind CSS"],
+      "secondary": []
+    },
+    {
+      "name": "Back-end",
+      "primary": ["Node.js", "NestJS"],
+      "secondary": ["FastAPI", "Django", "Spring Boot"]
+    },
+    {
+      "name": "Dados",
+      "primary": ["Prisma", "PostgreSQL"],
+      "secondary": ["SQL Server", "MySQL", "MongoDB", "Redis"]
+    },
+    {
+      "name": "Infraestrutura",
+      "primary": [],
+      "secondary": ["Docker", "Linux", "GitLab CI/CD"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "AgroVision AI",
+      "repo": "agrovision",
+      "illustration": "fields",
+      "description": "Analisa vídeos de áreas rurais e registra eventos para revisão.",
+      "stack": ["Python", "FastAPI", "OpenCV", "YOLO", "SQLite"]
+    },
+    {
+      "name": "BotJs1",
+      "repo": "BotJs1",
+      "illustration": "messages",
+      "description": "Automatiza a moderação e a abertura de chamados em servidores do Discord.",
+      "stack": ["Node.js", "discord.js", "MongoDB"]
+    }
+  ],
+  "closing": "Quer conversar sobre uma integração?"
+}

@@ -1,83 +1,53 @@
-![Marcos Felipe Domborovski, full-stack software developer](artwork/orchid/banner.svg)
+<!--
+  Edit profile.json to change jobs, technologies, projects or contact details.
+  Run node scripts/generate.mjs from the repository root with Node.js 22+.
+  Check with node scripts/validate.mjs. Activity refreshes on Sundays via Actions.
+  This README and the SVGs under assets/ are generated. Do not edit them directly.
+-->
 
-![Scrolling technologies: TypeScript, JavaScript, Python, Java, Dart, PHP, SQL, LSP, HTML, CSS, Node.js, React, and Senior ERP](artwork/orchid/stack-strip.svg)
+<picture><source media="(max-width: 760px)" srcset="assets/hero/identity-mobile.svg"><img src="assets/hero/identity.svg" alt="Marcos Felipe Domborovski — Desenvolvedor full-stack. Do pedido de compra à aprovação. Um traço percorre o monograma MD entre linhas que convergem." width="100%"></picture>
 
-<p>
-  <a href="#profile-work">What I work on</a> ·
-  <a href="#profile-stack">Languages and technologies</a> ·
-  <a href="#profile-projects">Selected projects</a>
-</p>
+*I build internal platforms for procurement, budget approvals and corporate training.*
 
-<h2><img src="artwork/orchid/section-about.svg" width="34" height="34" alt=""> About</h2>
+Trabalho na **TerceirizeMais**, em Toledo, Paraná, Brasil. Curso Engenharia de Software na Faculdade Donaduzzi (Biopark). Português nativo e inglês técnico.
 
-I’m a full-stack software developer. Most of my current work is on the web, where I build internal applications, APIs, and integrations with JavaScript and TypeScript. I also customize Senior ERP, extend PHP systems, and build Discord bots. My hands-on experience includes Flutter apps, Python projects, and object-oriented programming in Java.
+<a href="#projetos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/projects-dark.svg"><img src="assets/links/projects-light.svg" alt="Ver projetos" width="143" height="44"></picture></a> <a href="mailto:marcosfelipedomborovski@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/email-dark.svg"><img src="assets/links/email-light.svg" alt="Contato" width="112" height="44"></picture></a>
 
-<a name="profile-work"></a>
-<h2><img src="artwork/orchid/section-work.svg" width="34" height="34" alt=""> What I work on</h2>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dividers/work-dark.svg"><img src="assets/dividers/work-light.svg" alt="O que construo" width="100%"></picture></h3>
 
-- **Web applications** · Build interfaces, APIs, and data models for internal platforms and dashboards.
-- **Senior ERP and integrations** · Write rules in LSP (Linguagem Senior de Programação), integrate systems through web services, and build custom screens directly inside the ERP. I also work with database triggers and schema customizations using CBDS (Central de Banco de Dados Senior).
-- **Automation and developer tooling** · Build and maintain Discord bots, browser automation, and deployment pipelines. I’ve worked with Docker, GitLab CI/CD, and automated testing.
-- **Mobile, data, and AI projects** · Built Flutter features for offline caching and favorites, worked with Python web apps, and experimented with computer vision and local AI.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/illustrations/platforms-dark.svg"><img src="assets/illustrations/platforms-light.svg" alt="Janela de uma aplicação" width="22" height="22"></picture> **Plataformas internas**<br>Desenvolvo as telas, APIs e consultas que as equipes usam no dia a dia.
 
-<a name="profile-stack"></a>
-<h2><img src="artwork/orchid/section-stack.svg" width="34" height="34" alt=""> Languages and technologies</h2>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/illustrations/approval-dark.svg"><img src="assets/illustrations/approval-light.svg" alt="Carrinho com aprovação" width="22" height="22"></picture> **Compras e orçamento**<br>Conecto pedidos de compra às etapas de aprovação do orçamento.
 
-<table width="100%">
-  <thead>
-    <tr><th align="left">Area</th><th align="left">Tools and technologies</th></tr>
-  </thead>
-  <tbody>
-    <tr><td><strong>Professional languages</strong></td><td>JavaScript, TypeScript, SQL, PHP, LSP</td></tr>
-    <tr><td><strong>Additional languages</strong></td><td>Python and Dart in hands-on projects, Java in object-oriented programming coursework</td></tr>
-    <tr><td><strong>Web interfaces</strong></td><td>HTML, CSS, React, Next.js, Vite, Tailwind CSS, TanStack Query, Sanity CMS</td></tr>
-    <tr><td><strong>Backend and APIs</strong></td><td>Node.js, Express, NestJS, REST APIs, Django, FastAPI</td></tr>
-    <tr><td><strong>Data and persistence</strong></td><td>PostgreSQL, Oracle Database, SQLite, MongoDB, Redis, Prisma, Mongoose</td></tr>
-    <tr><td><strong>ERP and service management</strong></td><td>Senior ERP, LSP, CBDS, web services, database triggers, custom screens, GLPI</td></tr>
-    <tr><td><strong>Automation and delivery</strong></td><td>Discord.js, Playwright, Puppeteer, Vitest, Docker, Docker Compose, Git, GitLab CI/CD</td></tr>
-    <tr><td><strong>Mobile and applied AI</strong></td><td>Flutter, YOLOv8, Ollama</td></tr>
-  </tbody>
-</table>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/illustrations/learning-dark.svg"><img src="assets/illustrations/learning-light.svg" alt="Capelo" width="22" height="22"></picture> **Educação corporativa**<br>Crio plataformas de treinamento on-line para as equipes.
 
-<a name="profile-projects"></a>
-<h2><img src="artwork/orchid/section-projects.svg" width="34" height="34" alt=""> Selected projects</h2>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/illustrations/reports-dark.svg"><img src="assets/illustrations/reports-light.svg" alt="Gráfico de barras" width="22" height="22"></picture> **Relatórios**<br>Integro dados do Senior ERP, do Senior HCM e do GLPI para gerar relatórios.
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><img src="artwork/orchid/learning.svg" loading="lazy" alt="Corporate learning platform"></h3>
-      <p>Built an employee learning platform with an admin dashboard, learning paths, progress tracking, and PDF certificates. Later took over development of a version adapted for another company.</p>
-      <p><strong>React · Vite · Express · Prisma · PostgreSQL</strong></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><img src="artwork/orchid/licensing.svg" loading="lazy" alt="ERP license management"></h3>
-      <p>Extended an ERP license management system, working on automation, the monitoring dashboard, and test coverage.</p>
-      <p><strong>Next.js · TypeScript · Prisma · PostgreSQL · Playwright</strong></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><img src="artwork/orchid/integration.svg" loading="lazy" alt="Budgeting and ERP integration"></h3>
-      <p>Implemented backend features for budget administration, approval rules based on spending limits, and integration of financial entries with Senior ERP.</p>
-      <p><strong>Node.js · NestJS · TypeScript · Oracle Database</strong></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><img src="artwork/orchid/dashboard.svg" loading="lazy" alt="Operations dashboard"></h3>
-      <p>Built the frontend for an operations dashboard and improved how it loads and displays data from the backend.</p>
-      <p><strong>TypeScript · Data integration</strong></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><img src="artwork/orchid/service-desk.svg" loading="lazy" alt="IT asset management workflows"></h3>
-      <p>Customized GLPI workflows for IT assets and integrated device transfers with Senior ERP.</p>
-      <p><strong>PHP · GLPI · Senior ERP</strong></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><img src="artwork/orchid/discord-bot.svg" loading="lazy" alt="Discord bot"></h3>
-      <p>Built and maintained a Discord bot with moderation, utility, and economy commands. Worked on reconnect behavior and deployment.</p>
-      <p><strong>JavaScript · Node.js · Discord.js · MongoDB · Docker</strong></p>
-      <p><a href="https://github.com/DomMarcs/BotJs1">View the source on GitHub</a></p>
-    </td>
-  </tr>
-</table>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dividers/stack-dark.svg"><img src="assets/dividers/stack-light.svg" alt="Tecnologias" width="100%"></picture></h3>
+
+**Linguagens**<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/typescript-dark.svg"><img src="assets/badges/typescript-light.svg" alt="TypeScript (tecnologia principal)" width="133" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/oracle-sql-pl-sql-dark.svg"><img src="assets/badges/oracle-sql-pl-sql-light.svg" alt="Oracle SQL / PL/SQL (tecnologia principal)" width="211" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/python-dark.svg"><img src="assets/badges/python-light.svg" alt="Python (tecnologia complementar)" width="103" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/php-dark.svg"><img src="assets/badges/php-light.svg" alt="PHP (tecnologia complementar)" width="85" height="38"></picture>
+
+**Front-end**<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/react-dark.svg"><img src="assets/badges/react-light.svg" alt="React (tecnologia principal)" width="95" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/next-js-app-router-dark.svg"><img src="assets/badges/next-js-app-router-light.svg" alt="Next.js (App Router) (tecnologia principal)" width="199" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/tailwind-css-dark.svg"><img src="assets/badges/tailwind-css-light.svg" alt="Tailwind CSS (tecnologia principal)" width="153" height="38"></picture>
+
+**Back-end**<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/node-js-dark.svg"><img src="assets/badges/node-js-light.svg" alt="Node.js (tecnologia principal)" width="107" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/nestjs-dark.svg"><img src="assets/badges/nestjs-light.svg" alt="NestJS (tecnologia principal)" width="108" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/fastapi-dark.svg"><img src="assets/badges/fastapi-light.svg" alt="FastAPI (tecnologia complementar)" width="112" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/django-dark.svg"><img src="assets/badges/django-light.svg" alt="Django (tecnologia complementar)" width="102" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/spring-boot-dark.svg"><img src="assets/badges/spring-boot-light.svg" alt="Spring Boot (tecnologia complementar)" width="138" height="38"></picture>
+
+**Dados**<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/prisma-dark.svg"><img src="assets/badges/prisma-light.svg" alt="Prisma (tecnologia principal)" width="104" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/postgresql-dark.svg"><img src="assets/badges/postgresql-light.svg" alt="PostgreSQL (tecnologia principal)" width="142" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/sql-server-dark.svg"><img src="assets/badges/sql-server-light.svg" alt="SQL Server (tecnologia complementar)" width="138" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/mysql-dark.svg"><img src="assets/badges/mysql-light.svg" alt="MySQL (tecnologia complementar)" width="106" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/mongodb-dark.svg"><img src="assets/badges/mongodb-light.svg" alt="MongoDB (tecnologia complementar)" width="121" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/redis-dark.svg"><img src="assets/badges/redis-light.svg" alt="Redis (tecnologia complementar)" width="94" height="38"></picture>
+
+**Infraestrutura**<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/docker-dark.svg"><img src="assets/badges/docker-light.svg" alt="Docker (tecnologia complementar)" width="103" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linux-dark.svg"><img src="assets/badges/linux-light.svg" alt="Linux (tecnologia complementar)" width="94" height="38"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/gitlab-ci-cd-dark.svg"><img src="assets/badges/gitlab-ci-cd-light.svg" alt="GitLab CI/CD (tecnologia complementar)" width="149" height="38"></picture>
+
+<a name="projetos"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dividers/projects-dark.svg"><img src="assets/dividers/projects-light.svg" alt="Projetos públicos" width="100%"></picture></h3>
+
+<a href="https://github.com/DomMarcs/agrovision"><picture><source media="(max-width: 760px)" srcset="assets/projects/fields-mobile.svg"><img src="assets/projects/fields.svg" alt="AgroVision AI. Analisa vídeos de áreas rurais e registra eventos para revisão. Tecnologias usadas — Python, FastAPI, OpenCV, YOLO, SQLite. Abrir repositório." width="100%"></picture></a>
+
+<a href="https://github.com/DomMarcs/BotJs1"><picture><source media="(max-width: 760px)" srcset="assets/projects/messages-mobile.svg"><img src="assets/projects/messages.svg" alt="BotJs1. Automatiza a moderação e a abertura de chamados em servidores do Discord. Tecnologias usadas — Node.js, discord.js, MongoDB. Abrir repositório." width="100%"></picture></a>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dividers/activity-dark.svg"><img src="assets/dividers/activity-light.svg" alt="Atividade no GitHub" width="100%"></picture></h3>
+
+De 12/12/2025 a 11/12/2026. Apenas contribuições públicas.
+
+<picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="assets/statistics/public-mobile-dark.svg"><source media="(max-width: 760px)" srcset="assets/statistics/public-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/statistics/public-dark.svg"><img src="assets/statistics/public-light.svg" alt="25 contribuições, 17 commits, 2 pull requests." width="100%"></picture><br><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="assets/contributions/months-mobile-dark.svg"><source media="(max-width: 760px)" srcset="assets/contributions/months-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/contributions/months-dark.svg"><img src="assets/contributions/months-light.svg" alt="Contribuições por mês. dez/2025 — 0, jan/2026 — 0, fev/2026 — 0, mar/2026 — 8, abr/2026 — 4, mai/2026 — 4, jun/2026 — 1, jul/2026 — 0, ago/2026 — 1, set/2026 — 1, out/2026 — 0, nov/2026 — 0, dez/2026 — 6." width="100%"></picture>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dividers/contact-dark.svg"><img src="assets/dividers/contact-light.svg" alt="Contato" width="100%"></picture></h3>
+
+<a href="mailto:marcosfelipedomborovski@gmail.com"><picture><source media="(max-width: 760px)" srcset="assets/footer/contact-mobile.svg"><img src="assets/footer/contact.svg" alt="Quer conversar sobre uma integração? Envie um e-mail para marcosfelipedomborovski@gmail.com" width="100%"></picture></a>
