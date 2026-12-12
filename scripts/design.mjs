@@ -33,6 +33,9 @@ export function label(value, x, y, size, color, weight = 700, tracking = 0, extr
 
 export function asset(name, w, h, title, desc, body, motion = '') {
   if (files.has(name) || !/^[a-z0-9-]+\/[a-z0-9-]+$/.test(name)) throw new Error('Invalid asset: ' + name);
+  // Some browsers do not pass the outer page's media emulation to an
+  // embedded SVG. Give picture a truly static file for those clients.
+  if (motion) asset(name + '-still', w, h, title, desc, body);
   const css = motion ? `<style>
     @media (prefers-reduced-motion: no-preference) { ${motion} }
     @media (prefers-reduced-motion: reduce) { .motion { animation: none !important } }
@@ -48,14 +51,26 @@ export function asset(name, w, h, title, desc, body, motion = '') {
 // Include a complete fallback for clients without picture or media query support.
 export function picture(name, alt, { mobile = false, themed = true, width = '100%', height } = {}) {
   const source = (query, suffix) => `<source media="${query}" srcset="assets/${name}${suffix}.svg">`;
-  const narrow = compactRanges.join(', ');
   const night = '(prefers-color-scheme: dark)';
+  const quiet = '(prefers-reduced-motion: reduce)';
+  const fallback = themed ? '-light' : '';
+  const sources = [];
+  for (const still of [true, false]) {
+    if (still && !files.has(name + fallback + '-still')) continue;
+    for (const compact of mobile ? [true, false] : [false]) {
+      for (const useDark of themed ? [true, false] : [false]) {
+        if (!still && !compact && !useDark) continue;
+        const media = (compact ? compactRanges : ['']).map(range =>
+          [range, useDark && night, still && quiet].filter(Boolean).join(' and ')
+        ).join(', ');
+        const suffix = (compact ? '-mobile' : '') + (useDark ? '-dark' : fallback) + (still ? '-still' : '');
+        sources.push(source(media, suffix));
+      }
+    }
+  }
   return [
-    '<picture>',
-    mobile && themed && source(compactRanges.map(range => range + ' and ' + night).join(', '), '-mobile-dark'),
-    mobile && source(narrow, themed ? '-mobile-light' : '-mobile'),
-    themed && source(night, '-dark'),
-    `<img src="assets/${name}${themed ? '-light' : ''}.svg" alt="${esc(alt)}" width="${width}"${height ? ` height="${height}"` : ''}>`,
+    '<picture>', ...sources,
+    `<img src="assets/${name}${fallback}.svg" alt="${esc(alt)}" width="${width}"${height ? ` height="${height}"` : ''}>`,
     '</picture>'
   ].filter(Boolean).join('');
 }

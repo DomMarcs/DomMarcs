@@ -88,7 +88,9 @@ for (const path of files) {
     verify(palette.has(paint.toUpperCase()) || /^(?:none|transparent|url\(#[\w.-]+\))$/i.test(paint),
       'Paint outside profile palette');
   }
+  if (path.endsWith('-still.svg')) verify(!/<style|<animate|<set\b/.test(svg), 'Motion in still file');
   if (/@keyframes|\banimation(?:-name)?:/.test(svg)) {
+    verify(used.has(path.replace(/\.svg$/, '-still.svg')), 'Missing static picture source');
     verify(/prefers-reduced-motion\s*:\s*reduce[^}]*animation\s*:\s*none/.test(svg),
       'Missing reduced-motion fallback');
   }
