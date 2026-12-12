@@ -22,7 +22,9 @@ export const round = v => Number(v.toFixed(2));
 export const repeat = (n, draw) => Array.from({ length: n }, (_, i) => draw(i)).join('\n');
 export const type = '-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif';
 export const period = '12s';
-export const breakpoint = 760;
+// GitHub puts the sidebar back at 768px, leaving only 383px for the
+// article on small tablets. Test the two narrow viewport ranges separately.
+const compactRanges = ['(max-width: 635px)', '(min-width: 768px) and (max-width: 959px)'];
 export const files = new Map();
 
 export function label(value, x, y, size, color, weight = 700, tracking = 0, extra = '') {
@@ -46,11 +48,11 @@ export function asset(name, w, h, title, desc, body, motion = '') {
 // Include a complete fallback for clients without picture or media query support.
 export function picture(name, alt, { mobile = false, themed = true, width = '100%', height } = {}) {
   const source = (query, suffix) => `<source media="${query}" srcset="assets/${name}${suffix}.svg">`;
-  const narrow = `(max-width: ${breakpoint}px)`;
+  const narrow = compactRanges.join(', ');
   const night = '(prefers-color-scheme: dark)';
   return [
     '<picture>',
-    mobile && themed && source(narrow + ' and ' + night, '-mobile-dark'),
+    mobile && themed && source(compactRanges.map(range => range + ' and ' + night).join(', '), '-mobile-dark'),
     mobile && source(narrow, themed ? '-mobile-light' : '-mobile'),
     themed && source(night, '-dark'),
     `<img src="assets/${name}${themed ? '-light' : ''}.svg" alt="${esc(alt)}" width="${width}"${height ? ` height="${height}"` : ''}>`,

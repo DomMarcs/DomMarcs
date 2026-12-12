@@ -22,14 +22,17 @@ export function heading(slug, title) {
   for (const { key, line } of themes) {
     const titleLength = round(title.length * 30);
     const rail = 24 + titleLength;
-    asset(`dividers/${slug}-${key}`, 960, 89, title, 'Linhas em paralelo se encontram à direita do título.', `
+    const body = `
     ${label(title.toUpperCase(), 0, 70, 74, line, 900, -1, `textLength="${titleLength}" lengthAdjust="spacingAndGlyphs"`)}
     <g stroke="${line}" fill="none">
       ${repeat(7, i => `<path d="M${rail} ${23+i*7}H${rail+46+i*7}L${rail+92+i*7} ${64-i*6}H958" stroke-width="2" opacity="${round(.32+i*.1)}"/>`)}
-    </g>`);
+    </g>`;
+    const description = 'Linhas em paralelo se encontram à direita do título.';
+    asset(`dividers/${slug}-${key}`, 960, 89, title, description, body);
+    asset(`dividers/${slug}-mobile-${key}`, 740, 89, title, description, body);
   }
   // h3 preserves native heading navigation without GitHub's h2 separator.
-  return `<h3>${picture('dividers/' + slug, title)}</h3>`;
+  return `<h3>${picture('dividers/' + slug, title, {mobile: true})}</h3>`;
 }
 
 export function navigation() {
@@ -41,12 +44,12 @@ export function navigation() {
     const width = i ? 112 : 143;
     for (const { key, paper, line } of themes) {
       const color = i ? line : paper;
-      asset(`links/${id}-${key}`, width, 44, title, i ? 'Enviar um e-mail a Marcos.' : 'Ir aos projetos públicos deste perfil.', `
-  <rect x="1" y="1" width="${width-2}" height="42" stroke="${line}" stroke-width="2" fill="${i ? 'none' : line}"/>
-  ${label(title, 13, 27, 16, color, 700, -.2)}
-  ${symbol(path, color, width-32, 12, 20)}`);
+      asset(`links/${id}-${key}`, width, 50, title, i ? 'Enviar um e-mail a Marcos.' : 'Ir aos projetos públicos deste perfil.', `
+  <rect x="1" y="4" width="${width-2}" height="42" stroke="${line}" stroke-width="2" fill="${i ? 'none' : line}"/>
+  ${label(title, 13, 30, 16, color, 700, -.2)}
+  ${symbol(path, color, width-32, 15, 20)}`);
     }
-    return `<a href="${href}">${picture('links/' + id, title, { width, height: 44 })}</a>`;
+    return `<a href="${href}">${picture('links/' + id, title, { width, height: 50 })}</a>`;
   }).join(' ');
 }
 
@@ -85,22 +88,24 @@ function project({ name, repo, illustration, description, stack }) {
   for (const compact of [false, true]) {
     const w = compact ? 480 : 960;
     const x = compact ? 20 : 30;
-    const max = compact ? 34 : 43;
+    const max = compact ? 27 : 43;
     const wrap = (s, limit) => s.split(' ').reduce((lines, word) => {
       if (lines.at(-1).length + word.length >= limit) lines.push(word);
       else lines[lines.length - 1] += (lines.at(-1) ? ' ' : '') + word;
       return lines;
     }, ['']);
     const copy = wrap(description, max);
-    const tech = compact && tools.length > 35
-      ? [stack.slice(0, 3).join(', '), stack.slice(3).join(', ')]
-      : wrap(tools, compact ? 36 : 64);
-    const y = compact ? 153 : 135;
-    const divider = y + (copy.length - 1) * 30 + (compact ? 21 : 26);
-    const h = divider + 61 + (tech.length - 1) * 27;
+    const tech = compact && stack.length >= 3
+      ? [stack.slice(0, 2).join(', '), stack.slice(2).join(', ')]
+      : wrap(tools, compact ? 24 : 64);
+    const y = compact ? 159 : 135;
+    const bodyStep = compact ? 37 : 30;
+    const techStep = compact ? 34 : 27;
+    const divider = y + (copy.length - 1) * bodyStep + (compact ? 21 : 26);
+    const h = divider + (compact ? 70 : 61) + (tech.length - 1) * techStep;
     const titleWidth = Math.min(name.length * (compact ? 26 : 43), compact ? 288 : 564);
     const drawing = compact
-      ? (inverse ? 'translate(323 4) scale(.45)' : 'translate(310 -4) scale(.48)')
+      ? (inverse ? 'translate(323 4) scale(.45)' : 'translate(320 -4) scale(.48)')
       : (inverse ? 'translate(689 8) scale(.69)' : 'translate(608 -16) scale(1.02)');
     asset(path + (compact ? '-mobile' : ''), w, h, name, alt, `
   <defs><clipPath id="art"><rect x="0" y="0" width="${w}" height="${compact ? 118 : divider-13}"/></clipPath></defs>
@@ -108,9 +113,9 @@ function project({ name, repo, illustration, description, stack }) {
   <g clip-path="url(#art)"><g transform="${drawing}">${art(detail, paper)}</g></g>
   ${label(name.toUpperCase(), x-2, compact ? 84 : 87, compact ? 65 : 88, ink, 900, -1,
     `textLength="${titleWidth}" lengthAdjust="spacingAndGlyphs"`)}
-  ${copy.map((s, i) => label(s, x, y + i*30, 24, ink, 500, -.35)).join('\n  ')}
+  ${copy.map((s, i) => label(s, x, y + i*bodyStep, compact ? 30 : 24, ink, 500, -.35)).join('\n  ')}
   <path d="M${x} ${divider}H${w-x}" fill="none" stroke="${ink}" stroke-width="2"/>
-  ${tech.map((s, i) => label(s, x, divider+38+i*27, 22, detail, 650, -.3)).join('\n  ')}
+  ${tech.map((s, i) => label(s, x, divider+(compact ? 44 : 38)+i*techStep, compact ? 28 : 22, detail, 650, -.3)).join('\n  ')}
   ${symbol('M4 20L20 4M4 4H20V20', ink, w-x-32, divider+15, 32)}`);
   }
   return `<a href="${href}">${picture(path, alt, { mobile: true, themed: false })}</a>`;
@@ -121,13 +126,13 @@ export function footer() {
   const { email, closing } = profile;
   for (const mobile of [true, false]) {
     const w = mobile ? 480 : 960;
-    const h = mobile ? 160 : 146;
+    const h = mobile ? 176 : 146;
     const x = mobile ? 18 : 31;
     asset('footer/contact' + (mobile ? '-mobile' : ''), w, h, 'Contato por e-mail', email, `
   <rect width="${w}" height="${h}" fill="${accent}"/>
-  ${label(closing, x, mobile ? 58 : 63, mobile ? 30 : 46, dark, 850, -.7, `textLength="${mobile ? 418 : 786}" lengthAdjust="spacingAndGlyphs"`)}
-  ${label(email, x, mobile ? 118 : 112, mobile ? 24 : 30, dark, 550, -.3, mobile ? 'textLength="387" lengthAdjust="spacingAndGlyphs"' : '')}
-  ${symbol('M4 20L20 4M4 4H20V20', dark, w-x-(mobile ? 32 : 62), mobile ? 91 : 40, mobile ? 32 : 62)}`);
+  ${label(closing, x, mobile ? 69 : 63, mobile ? 38 : 46, dark, 850, -.7, `textLength="${mobile ? 383 : 786}" lengthAdjust="spacingAndGlyphs"`)}
+  ${label(email, x, mobile ? 135 : 112, 30, dark, 550, -.3, mobile ? 'textLength="438" lengthAdjust="spacingAndGlyphs"' : '')}
+  ${symbol('M4 20L20 4M4 4H20V20', dark, w-x-(mobile ? 32 : 62), mobile ? 38 : 40, mobile ? 32 : 62)}`);
   }
   return `<a href="mailto:${email}">${picture('footer/contact', closing + ' Envie um e-mail para ' + email, { mobile: true, themed: false })}</a>`;
 }

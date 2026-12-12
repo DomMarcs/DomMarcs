@@ -88,8 +88,8 @@
 </g></g></g>
     <text x="21" y="246" font-size="89" font-weight="900" letter-spacing="-1.068" fill="#FBF5FF" textLength="429" lengthAdjust="spacingAndGlyphs" stroke="#FBF5FF" stroke-width="1.068">MARCOS FELIPE</text>
     <text x="21" y="318" font-size="92" font-weight="900" letter-spacing="-1.104" fill="#BC8BFB" textLength="429" lengthAdjust="spacingAndGlyphs" stroke="#BC8BFB" stroke-width="1.104">DOMBOROVSKI</text>
-    <text x="24" y="383" font-size="30" font-weight="750" letter-spacing="-0.7" fill="#FBF5FF" >Desenvolvedor full-stack</text>
-    <text x="24" y="425" font-size="24" font-weight="500" letter-spacing="-0.3" fill="#BC8BFB" >Do pedido de compra à aprovação.</text>
+    <text x="24" y="383" font-size="36" font-weight="750" letter-spacing="-0.7" fill="#FBF5FF" >Desenvolvedor full-stack</text>
+    <text x="24" y="433" font-size="30" font-weight="500" letter-spacing="-0.3" fill="#BC8BFB" textLength="422" lengthAdjust="spacingAndGlyphs">Do pedido de compra à aprovação.</text>
     <path d="M24 471H456" stroke="#BC8BFB" stroke-width="2" opacity=".26"/>
     <path d="M24 471h32m5 0h12m5 0h5" stroke="#BC8BFB" stroke-width="5"/>
   </g>

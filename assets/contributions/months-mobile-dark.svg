@@ -9,27 +9,27 @@
     @media (prefers-reduced-motion: reduce) { .motion { animation: none !important } }
   </style>
   <rect width="480" height="179" fill="#1B0D30"/>
-    <defs><clipPath id="columns"><rect x="118.52" y="37" width="21.42" height="95"/><rect x="155.44" y="84.5" width="21.42" height="47.5"/><rect x="192.37" y="84.5" width="21.42" height="47.5"/><rect x="229.29" y="120.12" width="21.42" height="11.88"/><rect x="303.14" y="120.12" width="21.42" height="11.88"/><rect x="340.06" y="120.12" width="21.42" height="11.88"/><rect x="450.83" y="60.75" width="21.42" height="71.25"/></clipPath></defs>
+    <defs><clipPath id="columns"><rect x="125.6" y="37" width="20.17" height="95"/><rect x="160.38" y="84.5" width="20.17" height="47.5"/><rect x="195.14" y="84.5" width="20.17" height="47.5"/><rect x="229.91" y="120.12" width="20.17" height="11.88"/><rect x="299.46" y="120.12" width="20.17" height="11.88"/><rect x="334.23" y="120.12" width="20.17" height="11.88"/><rect x="438.54" y="60.75" width="20.17" height="71.25"/></clipPath></defs>
     <g>
-    <text x="18.46" y="163" font-size="21" font-weight="600" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">dez</text>
-    <g fill="#BC8BFB"><rect x="118.52" y="37" width="21.42" height="95"/></g>
-    <text x="129.23" y="28" font-size="22" font-weight="700" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">8</text>
-    <text x="129.23" y="163" font-size="21" font-weight="600" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">mar</text>
-    <g fill="#BC8BFB"><rect x="155.44" y="84.5" width="21.42" height="47.5"/></g>
-    <text x="166.15" y="75.5" font-size="22" font-weight="700" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">4</text>
-    <g fill="#BC8BFB"><rect x="192.37" y="84.5" width="21.42" height="47.5"/></g>
-    <text x="203.08" y="75.5" font-size="22" font-weight="700" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">4</text>
-    <g fill="#BC8BFB"><rect x="229.29" y="120.12" width="21.42" height="11.88"/></g>
-    <text x="240" y="111.12" font-size="22" font-weight="700" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">1</text>
-    <text x="240" y="163" font-size="21" font-weight="600" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">jun</text>
-    <g fill="#BC8BFB"><rect x="303.14" y="120.12" width="21.42" height="11.88"/></g>
-    <text x="313.85" y="111.12" font-size="22" font-weight="700" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">1</text>
-    <g fill="#BC8BFB"><rect x="340.06" y="120.12" width="21.42" height="11.88"/></g>
-    <text x="350.77" y="111.12" font-size="22" font-weight="700" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">1</text>
-    <text x="350.77" y="163" font-size="21" font-weight="600" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">set</text>
-    <g fill="#BC8BFB"><rect x="450.83" y="60.75" width="21.42" height="71.25"/></g>
-    <text x="461.54" y="51.75" font-size="22" font-weight="700" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">6</text>
-    <text x="461.54" y="163" font-size="21" font-weight="600" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">dez</text></g>
+    <text x="31.38" y="163" font-size="27" font-weight="600" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">dez</text>
+    <g fill="#BC8BFB"><rect x="125.6" y="37" width="20.17" height="95"/></g>
+    <text x="135.69" y="28" font-size="28" font-weight="700" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">8</text>
+    <text x="135.69" y="163" font-size="27" font-weight="600" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">mar</text>
+    <g fill="#BC8BFB"><rect x="160.38" y="84.5" width="20.17" height="47.5"/></g>
+    <text x="170.46" y="75.5" font-size="28" font-weight="700" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">4</text>
+    <g fill="#BC8BFB"><rect x="195.14" y="84.5" width="20.17" height="47.5"/></g>
+    <text x="205.23" y="75.5" font-size="28" font-weight="700" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">4</text>
+    <g fill="#BC8BFB"><rect x="229.91" y="120.12" width="20.17" height="11.88"/></g>
+    <text x="240" y="111.12" font-size="28" font-weight="700" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">1</text>
+    <text x="240" y="163" font-size="27" font-weight="600" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">jun</text>
+    <g fill="#BC8BFB"><rect x="299.46" y="120.12" width="20.17" height="11.88"/></g>
+    <text x="309.54" y="111.12" font-size="28" font-weight="700" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">1</text>
+    <g fill="#BC8BFB"><rect x="334.23" y="120.12" width="20.17" height="11.88"/></g>
+    <text x="344.31" y="111.12" font-size="28" font-weight="700" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">1</text>
+    <text x="344.31" y="163" font-size="27" font-weight="600" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">set</text>
+    <g fill="#BC8BFB"><rect x="438.54" y="60.75" width="20.17" height="71.25"/></g>
+    <text x="448.62" y="51.75" font-size="28" font-weight="700" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">6</text>
+    <text x="448.62" y="163" font-size="27" font-weight="600" letter-spacing="0" fill="#FBF5FF" text-anchor="middle">dez</text></g>
     <g clip-path="url(#columns)" opacity=".46">
       <g transform="scale(0.5 1)">
         <path class="motion sweep" transform="translate(-120 0)" d="M42 0H102L60 132H0Z" fill="#1B0D30"/>
@@ -37,6 +37,6 @@
     </g>
     <path d="M0 132H480" stroke="#BC8BFB" stroke-width="2"/>
     <g transform="translate(0 132) scale(0.5 1)">
-      <path class="motion sweep" d="M0 0H110" stroke="#FBF5FF" stroke-width="5"/>
+      <path class="motion sweep" transform="translate(-120 0)" d="M0 0H110" stroke="#FBF5FF" stroke-width="5"/>
     </g>
 </svg>

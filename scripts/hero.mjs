@@ -49,7 +49,7 @@ export function hero() {
     const titleWidth = mobile ? 429 : Math.round(w * major) - x - 12;
     const display = (value, y, size, color) => label(value.toUpperCase(), x - 3, y, size, color, 900, -size * .012,
       `textLength="${titleWidth}" lengthAdjust="spacingAndGlyphs" stroke="${color}" stroke-width="${size * .012}"`);
-    const detail = mobile ? 24 : 29;
+    const detail = mobile ? 30 : 29;
     asset('hero/identity' + (mobile ? '-mobile' : ''), w, h, title, desc, `
   <defs>
     <linearGradient id="tint" ${wash}>
@@ -71,7 +71,7 @@ export function hero() {
     ${display(name[0], top, mobile ? 89 : 136, light)}
     ${display(name[1], top + (mobile ? 72 : 110), mobile ? 92 : 142, accent)}
     ${label(role, x, mobile ? 383 : 331, detail + 6, light, 750, -.7)}
-    ${label(tagline, x, mobile ? 425 : 377, detail, accent, 500, -.3)}
+    ${label(tagline, x, mobile ? 433 : 377, detail, accent, 500, -.3, mobile ? 'textLength="422" lengthAdjust="spacingAndGlyphs"' : '')}
     <path d="M${x} ${h-17}H${w-x}" stroke="${accent}" stroke-width="2" opacity=".26"/>
     <path d="M${x} ${h-17}h32m5 0h12m5 0h5" stroke="${accent}" stroke-width="5"/>
   </g>`, motion);
